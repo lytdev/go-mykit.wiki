@@ -49,6 +49,16 @@ go get github.com/xuri/excelize/v2
 
 目前在`excel`支持的日期格式：<https://github.com/lytdev/go-myexcel/blob/main/gformt/dateformat_test.go>
 
+# 接口说明
+
+* `NewExcelStructDefault`:实例化转换对象
+
+* `SetPointerStruct`：设置结构体指针
+
+* `RowsAllProcess`和`RowsProcess`：处理二维数组数据，即`excel`读取出来的数据
+
+* `Row`：处理一维数组数据，即`excel`的一行数据
+
 # 案例
 ## excel读取转结构体列表
 ```golang
