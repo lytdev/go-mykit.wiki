@@ -1,4 +1,4 @@
-> `excelize/v2`的增版版本，支持读取`excel`并转换为`map`和`struct`；核心部分没有使用任何`第三方包`,引入第三方包都是测试和转换使用的
+> `excelize/v2`的增版扩展版本(不做修改，制作扩展)，支持读取`excel`并转换为`struct`；核心部分没有使用任何`第三方包`,引入第三方包都是测试和转换使用的
 
 > 同时此工具也支持二维数组转结构体切片
 
@@ -6,7 +6,7 @@
 
 项目中执行引入包
 
-> go get -u github.com/lytdev/go-myexcel
+> go get -u github.com/lytdev/go-mykit/gme
 
 结构体`TAG` 中,为了语义明确建议写明`gme`如果不写的话是适用属性充当默认值
 
@@ -39,7 +39,7 @@ var bookList = [][]string{
  }
 ```
 
-如果要执行案例测试,先引入案例依赖
+如果要执行案例测试,先引入`excel`依赖
 
 ```bin
 go get github.com/xuri/excelize/v2
